@@ -1,0 +1,6 @@
+@OrderPricingSystem_HostAddress = http://localhost:5262
+
+### Pricing calculation
+GET {{OrderPricingSystem_HostAddress}}/api/pricing/calculate?productId=PROD-001&quantity=55&country=MK
+Accept: application/json
+
